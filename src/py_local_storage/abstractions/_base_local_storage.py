@@ -29,5 +29,5 @@ class BaseLocalStorage(ABC, Generic[T]):
         raise NotImplementedError
 
     @abstractmethod
-    def filter(self, **kwargs: T) -> list[T]:
+    def filter(self, key: str) -> list[T]:
         raise NotImplementedError
