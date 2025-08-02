@@ -13,10 +13,10 @@ class BaseLocalStorage(ABC, Generic[T]):
         *,
         auto_save: bool = True,
     ) -> None:
-        self.__path = path if isinstance(path, Path) else Path(path)
-        self.__metadata = metadata
-        self.__auto_save = auto_save
-        self.__data: dict[str, T] = {}
+        self._path = path if isinstance(path, Path) else Path(path)
+        self._metadata = metadata
+        self._auto_save = auto_save
+        self._data: dict[str, T] = {}
         self._load()
 
     @abstractmethod
