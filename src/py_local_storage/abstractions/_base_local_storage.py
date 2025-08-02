@@ -1,11 +1,10 @@
 from abc import ABC, abstractmethod
 from pathlib import Path
-from typing import Generic
 
-from py_local_storage.types import MetadataDict, T
+from py_local_storage.types import MetadataDict
 
 
-class BaseLocalStorage(ABC, Generic[T]):
+class BaseLocalStorage[T](ABC):
     def __init__(
         self,
         path: str | Path,

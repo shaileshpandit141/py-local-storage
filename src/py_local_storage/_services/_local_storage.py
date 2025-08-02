@@ -1,12 +1,11 @@
 import json
 from pathlib import Path
-from typing import Generic
 
 from py_local_storage.abstractions import BaseLocalStorage
-from py_local_storage.types import FileDict, MetadataDict, T
+from py_local_storage.types import FileDict, MetadataDict
 
 
-class LocalStorage(BaseLocalStorage[T], Generic[T]):
+class LocalStorage[T](BaseLocalStorage[T]):
     def __init__(
         self,
         path: str | Path,
