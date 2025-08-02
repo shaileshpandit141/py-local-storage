@@ -2,14 +2,14 @@ from abc import ABC, abstractmethod
 from pathlib import Path
 from typing import Generic
 
-from py_local_storage.types import MetaDataDict, T
+from py_local_storage.types import MetadataDict, T
 
 
 class BaseLocalStorage(ABC, Generic[T]):
     def __init__(
         self,
         path: str | Path,
-        metadata: MetaDataDict,
+        metadata: MetadataDict,
         *,
         auto_save: bool = True,
     ) -> None:
