@@ -1,9 +1,9 @@
 from typing import Generic, TypedDict
 
 from ._generic import T
-from ._metadata import MetaDataDict
+from ._metadata import MetadataDict
 
 
 class FileDict(TypedDict, Generic[T]):
-    metadata: MetaDataDict
+    metadata: MetadataDict
     data: dict[str, T]

@@ -1,5 +1,5 @@
-from ._file_dict import FileDict
+from ._file import FileDict
 from ._generic import T
-from ._metadata import MetaDataDict
+from ._metadata import MetadataDict
 
-__all__ = ["FileDict", "MetaDataDict", "T"]
+__all__ = ["FileDict", "MetadataDict", "T"]

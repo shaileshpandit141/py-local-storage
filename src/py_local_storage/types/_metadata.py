@@ -1,6 +1,6 @@
 from typing import TypedDict
 
 
-class MetaDataDict(TypedDict):
+class MetadataDict(TypedDict):
     title: str
     description: str
