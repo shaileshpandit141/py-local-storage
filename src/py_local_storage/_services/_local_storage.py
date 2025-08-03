@@ -23,6 +23,10 @@ class LocalStorage[T](BaseLocalStorage[T]):
     def data(self) -> dict[str, T]:
         return self._data
 
+    def _create_file(self) -> None:
+        if not self._path.exists():
+            self._path.touch(exist_ok=True)
+
     def _load(self) -> None:
         with self._path.open("r", encoding="utf-8") as file:
             data: FileDict[T] = json.load(file)
