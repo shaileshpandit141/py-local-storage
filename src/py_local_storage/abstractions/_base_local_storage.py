@@ -16,6 +16,7 @@ class BaseLocalStorage[T](ABC):
         self._metadata = metadata
         self._auto_save = auto_save
         self._data: dict[str, T] = {}
+        self._create_file()
         self._load()
 
     @property
