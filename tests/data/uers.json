@@ -3,5 +3,9 @@
     "title": "user records",
     "description": "some user records description..."
   },
-  "data": {}
+  "data": {
+    "id": 1,
+    "name": "shailesh",
+    "age": 26
+  }
 }
