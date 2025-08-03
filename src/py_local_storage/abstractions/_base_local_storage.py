@@ -29,7 +29,3 @@ class BaseLocalStorage[T](ABC):
     @abstractmethod
     def write(self, key: str, value: object) -> dict[str, T]:
         raise NotImplementedError
-
-    @abstractmethod
-    def filter(self, key: str) -> list[T]:
-        raise NotImplementedError
