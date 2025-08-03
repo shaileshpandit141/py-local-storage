@@ -29,6 +29,10 @@ class BaseLocalStorage[T](ABC):
         raise NotImplementedError
 
     @abstractmethod
+    def _create_file(self) -> None:
+        raise NotImplementedError
+
+    @abstractmethod
     def _load(self) -> None:
         raise NotImplementedError
 
