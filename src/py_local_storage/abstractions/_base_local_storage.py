@@ -18,6 +18,16 @@ class BaseLocalStorage[T](ABC):
         self._data: dict[str, T] = {}
         self._load()
 
+    @property
+    @abstractmethod
+    def metadata(self) -> None:
+        raise NotImplementedError
+
+    @property
+    @abstractmethod
+    def data(self) -> None:
+        raise NotImplementedError
+
     @abstractmethod
     def _load(self) -> None:
         raise NotImplementedError
