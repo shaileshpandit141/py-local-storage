@@ -37,5 +37,5 @@ class BaseLocalStorage[T](ABC):
         raise NotImplementedError
 
     @abstractmethod
-    def write(self, key: str, value: object) -> dict[str, T]:
+    def write(self, **kwargs: T) -> dict[str, T]:
         raise NotImplementedError
