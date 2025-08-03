@@ -28,3 +28,9 @@ class LocalStorage[T](BaseLocalStorage[T]):
             data: FileDict[T] = json.load(file)
         self._metadata = data["metadata"]
         self._data = data["data"]
+
+    def save(self) -> None:
+        with self._path.open("w", encoding="utf-8") as file:
+            file.write(
+                json.dumps({"metadata": self._metadata, "data": self._data}, indent=2)
+            )
