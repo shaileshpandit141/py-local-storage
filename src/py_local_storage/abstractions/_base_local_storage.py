@@ -20,12 +20,12 @@ class BaseLocalStorage[T](ABC):
 
     @property
     @abstractmethod
-    def metadata(self) -> None:
+    def metadata(self) -> MetadataDict:
         raise NotImplementedError
 
     @property
     @abstractmethod
-    def data(self) -> None:
+    def data(self) -> dict[str, T]:
         raise NotImplementedError
 
     @abstractmethod
