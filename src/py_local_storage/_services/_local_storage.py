@@ -19,10 +19,6 @@ class LocalStorage[T](BaseLocalStorage[T]):
     def metadata(self) -> MetadataDict:
         return self._metadata
 
-    @property
-    def data(self) -> dict[str, T]:
-        return self._data
-
     def _load(self) -> None:
         with self._path.open("r", encoding="utf-8") as file:
             data: FileDict[T] = json.load(file)
