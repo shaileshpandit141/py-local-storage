@@ -34,3 +34,14 @@ class LocalStorage[T](BaseLocalStorage[T]):
             file.write(
                 json.dumps({"metadata": self._metadata, "data": self._data}, indent=2)
             )
+
+    def write(self, **kwargs: T) -> dict[str, T]:
+        if len(kwargs) == 0:
+            msg = "Empty kwargs is not supported"
+            raise ValueError(msg)
+
+        self._data.update(kwargs)
+        if self._auto_save:
+            self.save()
+
+        return kwargs
