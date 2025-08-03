@@ -26,6 +26,7 @@ class LocalStorage[T](BaseLocalStorage[T]):
     def _create_file(self) -> None:
         if not self._path.exists():
             self._path.touch(exist_ok=True)
+        self.save()
 
     def _load(self) -> None:
         with self._path.open("r", encoding="utf-8") as file:
